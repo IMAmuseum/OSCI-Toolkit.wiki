@@ -1,11 +1,11 @@
-The online version of ePub content for a publication can be fetched via URL with the format http://[hostname]/[book title]. This URL will return the [ePub Package Document](http://idpf.org/epub/30/spec/epub30-publications.html#sec-package-def), which contains publication metadata and references to all content contained in the publication.
+The online version of ePub content for a publication will be fetched via URL with the format http://[hostname]/[book title]. This URL will return the [ePub Package Document](http://idpf.org/epub/30/spec/epub30-publications.html#sec-package-def), which contains publication metadata and references to all content contained in the publication.
 
 
 Example:
 
     <package version="3.0" unique-identifier="publication-id">
       <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
-        <dc:identifier id="pub-id">urn:uuid:A1B0D67E-2E81-4DF5-9E67-A64CBE366809</dc:identifier>
+        <dc:identifier id="publication-id">urn:uuid:A1B0D67E-2E81-4DF5-9E67-A64CBE366809</dc:identifier>
         <dc:title>Publication Title</dc:title>
         <dc:language>en</dc:language>
         <meta property="dcterms:modified">2011-01-01T12:00:00Z</meta>
