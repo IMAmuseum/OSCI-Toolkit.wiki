@@ -24,6 +24,8 @@ Example:
       </spine>
     </package>
 
+Note: A conforming ePub reader must recognize the manifest item with properties="nav" as the Navigation Document for the publication
+
 Note: There is also an optional [\<bindings\>](http://idpf.org/epub/30/spec/epub30-publications.html#elemdef-bindings) element of \<package\> which we may use to handle advanced media types.
 
 Note: When exporting the ePub content as a file, the URLs within the manifest should be converted to relative file paths corresponding to the files that will be exported into the ePub container (i.e. zip archive).
