@@ -1,4 +1,4 @@
-The navigation schema output by the OSCI Toolkit navigation module will conform with the [ePub3 Navigation Document Specification](http://idpf.org/epub/30/spec/epub30-contentdocs.html#sec-xhtml-nav).
+The OSCI Toolkit navigation module follows the [ePub3 Navigation Document Specification](http://idpf.org/epub/30/spec/epub30-contentdocs.html#sec-xhtml-nav) when generating output.
 
 Additional metadata for a content section is added with attributes of the form data-[name] on the \<a\> element linking to the content.
 
