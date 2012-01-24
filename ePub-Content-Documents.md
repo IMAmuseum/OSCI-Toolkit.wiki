@@ -1,7 +1,25 @@
-
 An ePub publication must supply at least one [Content Document](http://idpf.org/epub/30/spec/epub30-contentdocs.html#sec-xhtml). These documents are referred to by both the Package Document and the Navigation Document.
 
 OSCI Toolkit will provide the Content Document for a section at http://[hostname]/[book name]/[section name]. The following sections highlight how OSCI Toolkit features will be represented within the ePub specification:
+
+## Figures:
+
+Figures should be identified with an id of the form **figure-N**. This will allow them to be referenced using http://url-to-the-section/#figure-N. We can leverage the bindings feature in the Package Document to provide widgets that implement advanced figure features. The markup in the content document would look like this:
+
+    <object id='figure-3' type='application/osci-tk-conservation-figure' data='url-to-the-data'>
+      <img src="url-to-fallback-image"/>
+    </object>
+
+The relevant parts of the package document would look like this:
+  
+    <manifest>
+        <item id="osci-tk-conservation-figure" href="osci-tk-conservation-figure.xhtml" 
+              media-type="application/xhtml+xml" properties="scripted"/>
+    </manifest>
+    <bindings>
+      <mediaType handler="osci-tk-conservation-figure" media-type="application/osci-tk-conservation-figure"/>
+    </bindings>
+
 
 ## Footnotes:
 
