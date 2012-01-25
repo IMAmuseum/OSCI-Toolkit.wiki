@@ -3,9 +3,10 @@
 ## API
 A list of the API categories to be implemented. Note that users are excluded from the API.
 
-* [ePub Navigation Documents](wiki/ePub Navigation Document)
-* [ePub Content Documents](wiki/ePub Content Documents)
-* [ePub Package Document](wiki/ePub Package Document)
-* [Search](wiki/Search Api)
+* Content
+    * [ePub Navigation Documents](wiki/ePub Navigation Document)
+    * [ePub Content Documents](wiki/ePub Content Documents)
+    * [ePub Package Document](wiki/ePub Package Document)
+    * [Search](wiki/Content Search Api)
 * Notes
 * Citation
