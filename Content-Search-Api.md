@@ -1,0 +1,1 @@
+The search api provides an interface for searching the contents of a publication.
