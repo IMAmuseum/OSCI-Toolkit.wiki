@@ -37,7 +37,8 @@ The search results will conform to the following structure:
                 content_id : "paragraph-1",
                 content : "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce...",
                 url : "http://.com/book-1/webreader/section-1#paragraph-1",
-                type : "paragraph"
+                type : "paragraph",
+                score : 1.591823
             }
         ]
     }
