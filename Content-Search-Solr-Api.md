@@ -4,9 +4,10 @@ The search api provides an interface for searching across the contents of public
 
 All book content should be indexed at the paragraph level. This will allow the content to be returned at a granularity that is useful to the user. In addition to indexing paragraph content, footnotes and figure captions can also be added to the index. The following fields are required to meet the Solr Search specification:
 
+* id - a unique id (a combination of book_id-section_id-content_id)
 * book_id - the id of the book the paragraph belongs to
 * section_id - the id of the section the paragraph is a part of
-* id - the id of the paragraph/footnote/caption
+* content_id - the id of the paragraph/footnote/caption
 * content - the content of the paragraph
 * url - the url that would link a user to the specific piece of content
 * type - paragraph||footnote||figure
@@ -22,10 +23,23 @@ The following parameters are available for searching content:
 
 The search results will conform to the following structure:
 
-```xml
-<response>
-    <result name="response" numFound="89" start="0" maxScore="1.5913925">
-
-    </result>
-</response>
+```json
+{
+    response : {
+        numFound : 1,
+        start : 0,
+        maxScore : 1.591823,
+        docs : [
+            {
+                id : "book-1-section-1-paragraph-1",
+                book_id : "book-1",
+                section_id : "section-1",
+                content_id : "paragraph-1",
+                content : "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce...",
+                url : "http://.com/book-1/webreader/section-1#paragraph-1",
+                type : "paragraph"
+            }
+        ]
+    }
+}
 ```
