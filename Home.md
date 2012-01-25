@@ -4,7 +4,7 @@
 A list of the API categories to be implemented. Note that users are excluded from the API.
 
 * Table of contents
-    * [ePub Content Documents](wiki/ePub Navigation Document)
+    * [ePub Navigation Documents](wiki/ePub Navigation Document)
     * Example URIs:
         * epub content - http://.com/book1, 
         * pdf - http://.com/pdf/book1, 
