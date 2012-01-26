@@ -9,4 +9,4 @@ A list of the API categories to be implemented. Note that users are excluded fro
     * [ePub Package Document](wiki/ePub Package Document)
     * [Solr Search](wiki/Content Search Solr Api)
 * Notes
-* Citation
+* [Citation](wiki/Citation Api)
