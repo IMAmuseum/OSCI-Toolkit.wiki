@@ -17,7 +17,10 @@ All book content should be indexed at the paragraph level. This will allow the c
 The following parameters are available for searching content:
 
 * q - The user entered query string
-* 
+* start - The start offset for paginated results
+* rows - The number of results to return
+* fq - Filter query to restrict docs to search (see http://wiki.apache.org/solr/CommonQueryParameters#fq)
+* sort - What field and direction to sort the results on (default is by relevancy)
 
 ## Results
 
