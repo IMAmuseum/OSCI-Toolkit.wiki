@@ -2,6 +2,10 @@ An ePub publication must supply at least one [Content Document](http://idpf.org/
 
 OSCI Toolkit will provide the Content Document for a section at http://[hostname]/[book name]/[section name]. The following sections highlight how OSCI Toolkit features will be represented within the ePub specification:
 
+## Paragraphs:
+
+Paragraphs should be identified with an id such as **paragraph-N**, allowing them to be referenced with a URL of the form http://url-to-the-section/#paragraph-N. 
+
 ## Figures:
 
 Figures should be identified with an id of the form **figure-N**. This will allow them to be referenced using http://url-to-the-section/#figure-N. We can leverage the bindings feature in the Package Document to provide widgets that implement advanced figure features. The markup in the content document would look like this:
