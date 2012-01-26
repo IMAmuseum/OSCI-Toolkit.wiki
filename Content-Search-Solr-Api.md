@@ -26,7 +26,7 @@ The following parameters are available for searching content:
 
 The search results will conform to the following structure:
 
-```json
+```javascript
 {
     response : {
         numFound : 1,
