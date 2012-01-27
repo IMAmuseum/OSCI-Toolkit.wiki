@@ -8,22 +8,47 @@ Paragraphs should be identified with an id such as **paragraph-N**, allowing the
 
 ## Figures:
 
-Figures should be identified with an id of the form **figure-N**. This will allow them to be referenced using http://url-to-the-section/#figure-N. We can leverage the bindings feature in the Package Document to provide widgets that implement advanced figure features. The markup in the content document would look like this:
+A figure reference will be identified with an id of the form **figref-N**. The corresponding figure parameters will be defined in a document referred to by the manifest. The contents within the object tag will be rendered if the media type is not supported by the reader and the reader is unable to execute the script for the media type referenced in the bindings.
 
-    <object id='figure-3' type='application/osci-tk-conservation-figure' data='url-to-the-data'>
+    <object id='figref-3' type='application/osci-tk-conservation-figure' data='figure-2.xml'>
       <img src="url-to-fallback-image"/>
     </object>
 
 The relevant parts of the package document would look like this:
   
     <manifest>
-        <item id="osci-tk-conservation-figure" href="osci-tk-conservation-figure.xhtml" 
-              media-type="application/xhtml+xml" properties="scripted"/>
+        ...
+        <item id='figimg-2' href="url-to-fallback-image" 
+            media-type="image/jpeg"
+        <item id="figure-2" href="figure-2.xml" 
+            media-type="osci-tk-conservation-figure"/>
+        <item id="osci-tk-conservation-figure-viewer" href="impl.xhtml" 
+            media-type="application/xhtml+xml" 
+            properties="scripted"/>
+        ...
     </manifest>
     <bindings>
-      <mediaType handler="osci-tk-conservation-figure" media-type="application/osci-tk-conservation-figure"/>
+      <mediaType handler="osci-tk-conservation-figure-viewer" media-type="application/osci-tk-conservation-figure"/>
     </bindings>
 
+In our case, our reader will support the osci-tk-conservation-figure type. It will see this type on the object element for the figure reference and load the data from the data attribute. If we decide to provide support for our custom media type in other ePub readers, we will need to add a script and a bindings section to the package document like so:
+
+    <manifest>
+        ...
+        <item id='figimg-2' href="url-to-fallback-image" 
+            media-type="image/jpeg"
+        <item id="figure-2" href="figure-2.xml" 
+            media-type="osci-tk-conservation-figure"/>
+        <item id="osci-tk-conservation-figure-viewer" href="impl.xhtml" 
+            media-type="application/xhtml+xml" 
+            properties="scripted"/>
+        ...
+    </manifest>
+    <bindings>
+      <mediaType handler="osci-tk-conservation-figure-viewer" media-type="application/osci-tk-conservation-figure"/>
+    </bindings>
+
+The reader will check the bindings in the package document, see that the osci-tk-conservation-figure-viewer item in the manifest handles this media type, and use it to process the data (we'll need to look into this more if we want to provide this feature). If the script cannot be executed or a handler can't be found (as would be the case if we don't implement the binding), the fallback content in the object element will be displayed. The best practice would be to use a file referenced in the manifest for the figure data so that a binding could be implemented in the future.
 
 ## Footnotes:
 
