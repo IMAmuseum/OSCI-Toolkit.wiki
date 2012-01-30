@@ -1,0 +1,31 @@
+The Notes API provides the ability to store and retrieve a user's notes for a publication at the paragraph level.
+
+## Storing Notes
+Notes are stored for an individual user at the paragraph level
+
+* Parameters
+    * book_id - The id of the book to store for
+    * section_id - The id of the section to store for
+    * paragraph_id - The id of the paragraph to store for
+
+## Requesting Notes
+Notes are retrieved per section, or by section and paragraph (optional)
+
+* Parameters
+    * book_id - The id of the book to retrieve for
+    * section_id - The id of the section to retrieve for
+    * paragraph_id (optional) - The id of the paragraph to retrieve for
+
+## Notes API Response
+
+The response will be returned in JSON with the following format:
+
+```javascript
+{
+    notes: [
+        { paragraph: (int), note: (string) },
+        { paragraph: (int), note: (string) },
+        { paragraph: (int), note: (string) } 
+    ]
+}
+```
