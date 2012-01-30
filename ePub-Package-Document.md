@@ -2,7 +2,7 @@ The online version of ePub content for a publication will be fetched via URL wit
 
 
 Example:
-
+```xml
     <package version="3.0" unique-identifier="publication-id">
       <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
         <dc:identifier id="publication-id">urn:uuid:A1B0D67E-2E81-4DF5-9E67-A64CBE366809</dc:identifier>
@@ -23,7 +23,7 @@ Example:
         ... (additional items in the primary sequence of content)
       </spine>
     </package>
-
+```
 Note: A conforming ePub reader must recognize the manifest item with properties="nav" as the Navigation Document for the publication
 
 Note: There is also an optional [\<bindings\>](http://idpf.org/epub/30/spec/epub30-publications.html#elemdef-bindings) element of \<package\> which we may use to handle advanced media types.
