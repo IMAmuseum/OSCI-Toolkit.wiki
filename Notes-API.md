@@ -7,6 +7,7 @@ Notes are stored for an individual user at the paragraph level
     * book_id - The id of the book to store for
     * section_id - The id of the section to store for
     * paragraph_id - The id of the paragraph to store for
+    * note - The content of the note
 
 ## Requesting Notes
 Notes are retrieved per section, or by section and paragraph (optional)
