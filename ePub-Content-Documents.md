@@ -9,7 +9,7 @@ Paragraphs should be identified with an id such as **paragraph-N**, allowing the
 ## Figures:
 
 A figure reference will be identified with an id of the form **figref-book#-section#-N**. The corresponding figure parameters will be defined in a document referred to by the manifest. The contents within the object tag will be rendered if the media type is not supported by the reader and the reader is unable to execute the script for the media type referenced in the bindings.
-```xml
+```html
     <object id='figref-3-13-4' type='application/osci-tk-conservation-figure' data='figure-2.xml'>
       <div class='figure-reference'>
         <img src="url-to-fallback-image"/>
@@ -29,7 +29,7 @@ The relevant parts of the package document would look like this:
     </manifest>
 ```
 The corresponding XML may look like:
-```xml
+```html
     <figure id="osci_body_fig_45_12" data-position="tl" data-columns="30%" data-aspect="1.6901" data-vertical_position="t" data-horizontal_position="l" data-figure_type="image" data-options="{}" data-occurences="1"  class="image">
     <a name="osci_body_fig_45_12"></a>
     <div class="figureContent">
