@@ -3,7 +3,7 @@ The OSCI Toolkit navigation module follows the [ePub3 Navigation Document Specif
 Additional metadata for a content section is added with attributes of the form data-[name] on the \<a\> element linking to the content.
 
 Example:
-```xml
+```html
     <nav epub:type='toc' id='book-11-toc'>
       <h1>Table of Contents</h1>
         <ol>
