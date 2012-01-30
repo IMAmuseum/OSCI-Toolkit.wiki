@@ -9,16 +9,16 @@ Paragraphs should be identified with an id such as **paragraph-N**, allowing the
 ## Figures:
 
 A figure reference will be identified with an id of the form **figref-book#-section#-N**. The corresponding figure parameters will be defined in a document referred to by the manifest. The contents within the object tag will be rendered if the media type is not supported by the reader and the reader is unable to execute the script for the media type referenced in the bindings.
-
+```xml
     <object id='figref-3-13-4' type='application/osci-tk-conservation-figure' data='figure-2.xml'>
       <div class='figure-reference'>
         <img src="url-to-fallback-image"/>
         <div class='caption'>Fig. 13.4</div>
       </div>
     </object>
-
+```
 The relevant parts of the package document would look like this:
-  
+```xml
     <manifest>
         ...
         <item id='figimg-2' href="url-to-fallback-image" 
@@ -27,9 +27,9 @@ The relevant parts of the package document would look like this:
             media-type="osci-tk-conservation-figure"/>
         ...
     </manifest>
-
+```
 The corresponding XML may look like:
-
+```xml
     <figure id="osci_body_fig_45_12" data-position="tl" data-columns="30%" data-aspect="1.6901" data-vertical_position="t" data-horizontal_position="l" data-figure_type="image" data-options="{}" data-occurences="1"  class="image">
     <a name="osci_body_fig_45_12"></a>
     <div class="figureContent">
@@ -51,10 +51,10 @@ The corresponding XML may look like:
         <p>
 	<em>Pointe de la Hève at Low Tide</em> (Kimbell Art Museum)</p>    </figcaption>
     </figure>
-
+```
 
 In our case, our reader will support the osci-tk-conservation-figure type. It will see this type on the object element for the figure reference and load the data from the data attribute. If we decide to provide support for our custom media type in other ePub readers, we will need to add a script and a bindings section to the package document like so:
-
+```xml
     <manifest>
         ...
         <item id='figimg-2' href="url-to-fallback-image" 
@@ -69,13 +69,13 @@ In our case, our reader will support the osci-tk-conservation-figure type. It wi
     <bindings>
       <mediaType handler="osci-tk-conservation-figure-viewer" media-type="application/osci-tk-conservation-figure"/>
     </bindings>
-
+```
 The reader will check the bindings in the package document, see that the osci-tk-conservation-figure-viewer item in the manifest handles this media type, and use it to process the data (we'll need to look into this more if we want to provide this feature). If the script cannot be executed or a handler can't be found (as would be the case if we don't implement the binding), the fallback content in the object element will be displayed. The best practice would be to use a file referenced in the manifest for the figure data so that a binding could be implemented in the future.
 
 ## Footnotes:
 
 Footnotes can use the **noteref** type from the default epub:type vocabulary.
-
+```html
     <html … xmlns:epub="http://www.idpf.org/2007/ops">
         …
         <p> … <a epub:type="noteref" href="#n1">1</a> … </p>    
@@ -85,7 +85,7 @@ Footnotes can use the **noteref** type from the default epub:type vocabulary.
         </aside>
         …
     </html> 
-
+```
 ## User notes:
 
 We should be able to use the same method as footnotes, but with a custom value of **osci-tk-user-note** for the epub:type attribute. These could then be handled in a different manner, and will be ignored by readers that don't recognize our custom type.
