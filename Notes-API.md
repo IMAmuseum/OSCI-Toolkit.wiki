@@ -1,6 +1,6 @@
 The Notes API provides the ability to store and retrieve a user's notes for a publication at the paragraph level.
 
-## Storing Notes
+## Storing Notes (HTTP POST http://example.com/notes)
 Notes are stored for an individual user at the paragraph level
 
 * Parameters
@@ -9,7 +9,7 @@ Notes are stored for an individual user at the paragraph level
     * paragraph_id - The id of the paragraph to store for
     * note - The content of the note
 
-## Requesting Notes
+## Requesting Notes (HTTP GET http://example.com/notes?book_id=1&section_id=2&paragraph_id=3)
 Notes are retrieved per section, or by section and paragraph (optional)
 
 * Parameters
@@ -25,8 +25,8 @@ The response will be returned in JSON with the following format:
 {
     notes: [
         { book_id: (string), section_id: (string), paragraph: (string), note: (string) },
-        { paragraph: (string), note: (string) },
-        { paragraph: (string), note: (string) } 
+        { book_id: (string), section_id: (string), paragraph: (string), note: (string) },
+        { book_id: (string), section_id: (string), paragraph: (string), note: (string) } 
     ]
 }
 ```
