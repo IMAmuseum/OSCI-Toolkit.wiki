@@ -23,9 +23,9 @@ The response will be returned in JSON with the following format:
 ```javascript
 {
     notes: [
-        { paragraph: (int), note: (string) },
-        { paragraph: (int), note: (string) },
-        { paragraph: (int), note: (string) } 
+        { book_id: (string), section_id: (string), paragraph: (string), note: (string) },
+        { paragraph: (string), note: (string) },
+        { paragraph: (string), note: (string) } 
     ]
 }
 ```
