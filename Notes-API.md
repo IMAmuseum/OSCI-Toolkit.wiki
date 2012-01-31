@@ -11,6 +11,14 @@ Notes are stored for an individual user at the paragraph level
     * paragraph_id (required) - The id of the paragraph to store for
     * note (required) - The content of the note
 
+The response will be returned in JSON with the following format:
+
+```javascript
+{
+    success: (boolean)
+}
+```
+
 ## Requesting Notes 
 (HTTP GET http://example.com/notes?book_id=1&section_id=2&paragraph_id=3)
 
@@ -25,17 +33,6 @@ The response will be returned in JSON with the following format:
 
 ```javascript
 {
-    success: (boolean)
-}
-```
-
-## Notes API Response
-
-The response will be returned in JSON with the following format:
-
-```javascript
-{
-    success: (boolean),
     notes: [
         { book_id: (string), section_id: (string), paragraph: (string), note: (string) },
         { book_id: (string), section_id: (string), paragraph: (string), note: (string) },
