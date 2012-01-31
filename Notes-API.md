@@ -21,12 +21,21 @@ Notes are retrieved per section, or by section and (optional) paragraph
     * section_id (optional) - The id of the section to retrieve for
     * paragraph_id (optional) - The id of the paragraph to retrieve for
 
+The response will be returned in JSON with the following format:
+
+```javascript
+{
+    success: (boolean)
+}
+```
+
 ## Notes API Response
 
 The response will be returned in JSON with the following format:
 
 ```javascript
 {
+    success: (boolean),
     notes: [
         { book_id: (string), section_id: (string), paragraph: (string), note: (string) },
         { book_id: (string), section_id: (string), paragraph: (string), note: (string) },
