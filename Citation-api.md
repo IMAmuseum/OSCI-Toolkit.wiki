@@ -3,9 +3,8 @@ The Citation api provides the ability to retrieve a citation for a publication a
 ## Requesting a Citation
 
 * Parameters
-    * book_id - The id of the book being cited
-    * section_id - The id of the section being cited
-    * paragraph_id - The id of the paragraph being cited
+    * section_id (required) - The id of the section being cited
+    * paragraph_id (required) - The id of the paragraph being cited
 
 ## Citation Response
 
