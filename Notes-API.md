@@ -6,10 +6,10 @@ The Notes API provides the ability to store and retrieve a user's notes for a pu
 Notes are stored for an individual user at the paragraph level
 
 * Parameters
-    * book_id (required) - The id of the book to store for
     * section_id (required) - The id of the section to store for
     * paragraph_id (required) - The id of the paragraph to store for
     * note (required) - The content of the note
+    * tags (optional) - An Array of tags to associate with this note
 
 The response will be returned in JSON with the following format:
 
@@ -25,9 +25,9 @@ The response will be returned in JSON with the following format:
 Notes are retrieved per section, or by section and (optional) paragraph
 
 * Parameters
-    * book_id (optional) - The id of the book to retrieve for
-    * section_id (optional) - The id of the section to retrieve for
+    * section_id (required) - The id of the section to retrieve for
     * paragraph_id (optional) - The id of the paragraph to retrieve for
+    * include_children (optional) - Retrieves notes for all children sections as well
 
 The response will be returned in JSON with the following format:
 
@@ -35,9 +35,9 @@ The response will be returned in JSON with the following format:
 {
     success: (boolean),
     notes: [
-        { book_id: (string), section_id: (string), paragraph: (string), note: (string) },
-        { book_id: (string), section_id: (string), paragraph: (string), note: (string) },
-        { book_id: (string), section_id: (string), paragraph: (string), note: (string) } 
+        { book_id: (string), section_id: (string), paragraph: (string), note: (string), tags: (array(string)) },
+        { book_id: (string), section_id: (string), paragraph: (string), note: (string), tags: (array(string)) },
+        { book_id: (string), section_id: (string), paragraph: (string), note: (string), tags: (array(string)) } 
     ]
 }
 ```
