@@ -33,6 +33,7 @@ The response will be returned in JSON with the following format:
 
 ```javascript
 {
+    success: (boolean),
     notes: [
         { book_id: (string), section_id: (string), paragraph: (string), note: (string) },
         { book_id: (string), section_id: (string), paragraph: (string), note: (string) },
