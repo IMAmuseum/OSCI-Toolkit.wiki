@@ -9,7 +9,7 @@ Notes are stored for an individual user at the paragraph level
     * section_id (required) - The id of the section to store for
     * paragraph_id (required) - The id of the paragraph to store for
     * note (required) - The content of the note
-    * tags (optional) - An Array of tags to associate with this note
+    * tags (optional) - An array of tags to associate with this note
 
 The response will be returned in JSON with the following format:
 
@@ -35,9 +35,9 @@ The response will be returned in JSON with the following format:
 {
     success: (boolean),
     notes: [
-        { book_id: (string), section_id: (string), paragraph: (string), note: (string), tags: (array(string)) },
-        { book_id: (string), section_id: (string), paragraph: (string), note: (string), tags: (array(string)) },
-        { book_id: (string), section_id: (string), paragraph: (string), note: (string), tags: (array(string)) } 
+        { book_id: (string), section_id: (string), paragraph: (string), note: (string), tags: [(string)] },
+        { book_id: (string), section_id: (string), paragraph: (string), note: (string), tags: [(string)] },
+        { book_id: (string), section_id: (string), paragraph: (string), note: (string), tags: [(string)] } 
     ]
 }
 ```
