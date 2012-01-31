@@ -13,12 +13,15 @@ The response will be returned in JSON with the following format:
 
 ```javascript
 {
-    author : "",
-    section_title : "",
-    book_title : "",
-    publisher : "",
-    paragraph : "",
-    publication_date : "",
-    editor : ""
+    success: (boolean),
+    citation: {
+        author : "",
+        section_title : "",
+        book_title : "",
+        publisher : "",
+        paragraph : "",
+        publication_date : "",
+        editor : ""
+    }
 }
 ```
