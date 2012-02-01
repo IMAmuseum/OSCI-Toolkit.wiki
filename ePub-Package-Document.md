@@ -32,4 +32,4 @@ Note: When exporting the ePub content as a file, the URLs within the manifest sh
 
 ### Under the hood
 
-The Drupal endpoint the generates the package document for a node is /node/#/package.opf. This will return the package document for the book that contains the node.
+The Drupal endpoint that generates the package document for a node is /node/#/package.opf. This will return the package document for the book that contains the node.
