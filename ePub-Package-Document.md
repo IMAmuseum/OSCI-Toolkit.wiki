@@ -29,3 +29,7 @@ Note: A conforming ePub reader must recognize the manifest item with properties=
 Note: There is also an optional [\<bindings\>](http://idpf.org/epub/30/spec/epub30-publications.html#elemdef-bindings) element of \<package\> which we may use to handle advanced media types.
 
 Note: When exporting the ePub content as a file, the URLs within the manifest should be converted to relative file paths corresponding to the files that will be exported into the ePub container (i.e. zip archive).
+
+### Under the hood
+
+The Drupal endpoint the generates the package document for a node is /node/#/package.opf. This will return the package document for the book that contains the node.
