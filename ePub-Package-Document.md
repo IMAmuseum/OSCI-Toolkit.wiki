@@ -1,4 +1,4 @@
-The online version of ePub content for a publication will be fetched via URL with the format http://[hostname]/[book title]. This URL will return the [ePub Package Document](http://idpf.org/epub/30/spec/epub30-publications.html#sec-package-def), which contains publication metadata and references to all content contained in the publication.
+The online version of ePub content for a publication will be fetched via URL with the format http://[hostname]/[book title]. This URL will return the [ePub Package Document](http://idpf.org/epub/30/spec/epub30-publications.html#sec-package-def), which contains publication metadata and references to all content contained in the publication. There will also be a URL for the downloadable version of the publication, which will return all of the ePub resources in a zip container with the .epub extension.
 
 
 Example:
@@ -32,4 +32,7 @@ Note: When exporting the ePub content as a file, the URLs within the manifest sh
 
 ### Under the hood
 
-The Drupal endpoint that generates the package document for a node is /node/#/package.opf. This will return the package document for the book that contains the node.
+Drupal endpoints: 
+
+* /node/#/package.opf. This will return the package document for the book that contains the node.
+* /node/#/download.epub. This will return all resources for the book containing the node, packaged in a zip container.
