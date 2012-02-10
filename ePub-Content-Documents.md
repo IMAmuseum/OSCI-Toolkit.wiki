@@ -1,6 +1,6 @@
 An ePub publication must supply at least one [Content Document](http://idpf.org/epub/30/spec/epub30-contentdocs.html#sec-xhtml). These documents are referred to by both the Package Document and the Navigation Document.
 
-OSCI Toolkit will provide the Content Document for a section at http://[hostname]/[book name]/[section name]. The following sections highlight how OSCI Toolkit features will be represented within the ePub specification:
+OSCI Toolkit will provide the Content Document for a section at http://[hostname]/[section id]/epub.xhtml. The following sections highlight how OSCI Toolkit features will be represented within the ePub specification:
 
 ## Paragraphs:
 
