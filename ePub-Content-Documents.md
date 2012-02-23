@@ -30,27 +30,17 @@ The relevant parts of the package document would look like this:
 ```
 The corresponding XML may look like:
 ```html
-    <figure id="osci_body_fig_45_12" data-position="tl" data-columns="30%" data-aspect="1.6901" data-vertical_position="t" data-horizontal_position="l" data-figure_type="image" data-options="{}" data-occurences="1"  class="image">
-    <a name="osci_body_fig_45_12"></a>
-    <div class="figureContent">
-        <a href="http://stanley.imamuseum.org/osci/sites/default/files/images/4_Monet%2C%2BLa%2BPointe%2Bde%2Bla%2BH%C3%A8ve%2Bat%2BLow%2BTide%2C%2B1865%2C%2BKimbell%2BArt%2BMuseum.jpg" title="Fig. 13.4
-	Pointe de la Hève at Low Tide (Kimbell Art Museum)"><img class="osci_image_full" data-src="http://stanley.imamuseum.org/osci/sites/default/files/images/4_Monet%2C%2BLa%2BPointe%2Bde%2Bla%2BH%C3%A8ve%2Bat%2BLow%2BTide%2C%2B1865%2C%2BKimbell%2BArt%2BMuseum.jpg" alt="Fig. 13.4
-	Pointe de la Hève at Low Tide (Kimbell Art Museum)" title="Fig. 13.4
-	Pointe de la Hève at Low Tide (Kimbell Art Museum)" /> <img class="osci_image_256" typeof="foaf:Image" data-src="http://stanley.imamuseum.org/osci/sites/default/files/styles/osci_image_256/public/images/4_Monet%2C%2BLa%2BPointe%2Bde%2Bla%2BH%C3%A8ve%2Bat%2BLow%2BTide%2C%2B1865%2C%2BKimbell%2BArt%2BMuseum.jpg" alt="Fig. 13.4
-	Pointe de la Hève at Low Tide (Kimbell Art Museum)" title="Fig. 13.4
-	Pointe de la Hève at Low Tide (Kimbell Art Museum)" /> <img class="osci_image_512" typeof="foaf:Image" data-src="http://stanley.imamuseum.org/osci/sites/default/files/styles/osci_image_512/public/images/4_Monet%2C%2BLa%2BPointe%2Bde%2Bla%2BH%C3%A8ve%2Bat%2BLow%2BTide%2C%2B1865%2C%2BKimbell%2BArt%2BMuseum.jpg" alt="Fig. 13.4
-	Pointe de la Hève at Low Tide (Kimbell Art Museum)" title="Fig. 13.4
-	Pointe de la Hève at Low Tide (Kimbell Art Museum)" /> <img class="osci_image_1024" typeof="foaf:Image" data-src="http://stanley.imamuseum.org/osci/sites/default/files/styles/osci_image_1024/public/images/4_Monet%2C%2BLa%2BPointe%2Bde%2Bla%2BH%C3%A8ve%2Bat%2BLow%2BTide%2C%2B1865%2C%2BKimbell%2BArt%2BMuseum.jpg" alt="Fig. 13.4
-	Pointe de la Hève at Low Tide (Kimbell Art Museum)" title="Fig. 13.4
-	Pointe de la Hève at Low Tide (Kimbell Art Museum)" /></a>    </div>
-        <div class="figureThumbnail" data-figure_id="osci_body_fig_45_12" data-pager_display="13.4">
-        <img data-figure_id="osci_body_fig_45_12" data-figure_number="4" data-occurences="1" typeof="foaf:Image" src="http://stanley.imamuseum.org/osci/sites/default/files/styles/osci_thumbnail_165w/public/images/4_Monet%2C%2BLa%2BPointe%2Bde%2Bla%2BH%C3%A8ve%2Bat%2BLow%2BTide%2C%2B1865%2C%2BKimbell%2BArt%2BMuseum.jpg" alt="13_4" />        <span class="figure_number">Fig. 13.4</span>
-    </div>
-        <figcaption class="osci_body_fig_45_12">
-        <span class="figure_number">Fig. 13.4</span>
-        <p>
-	<em>Pointe de la Hève at Low Tide</em> (Kimbell Art Museum)</p>    </figcaption>
-    </figure>
+    <?xml version="1.0" encoding="utf-8"?>
+    <!DOCTYPE html>
+    <html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops">
+	<head></head>
+    <body>
+      <figure id="fig_17_1" data-position="n" data-columns="50%" data-options="{}">
+        <div class='figure_content'><video src='http://localhost:10088/oscitoolkit/sites/default/files/videos/8b7b6dc4a8ed0b53_ipod.mp4'><p>Fallback thumbnail</p></video></div>
+        <figcaption>Fig. 1 Testing</figcaption>
+     </figure>
+    </body>
+    </html>
 ```
 
 In our case, our reader will support the osci-tk-conservation-figure type. It will see this type on the object element for the figure reference and load the data from the data attribute. If we decide to provide support for our custom media type in other ePub readers, we will need to add a script and a bindings section to the package document like so:
