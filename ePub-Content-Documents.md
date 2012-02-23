@@ -10,12 +10,12 @@ Paragraphs should be identified with an id such as **paragraph-N**, allowing the
 
 A figure reference will be identified with an id of the form **figref-book#-section#-N**. The corresponding figure parameters will be defined in a document referred to by the manifest. The contents within the object tag will be rendered if the media type is not supported by the reader and the reader is unable to execute the script for the media type referenced in the bindings.
 ```html
-    <object id='figref-3-13-4' type='application/osci-tk-conservation-figure' data='figure-2.xml'>
-      <div class='figure-reference'>
+    <figure id='fig_3_13'>
+      <object id='fig-3-13' type='application/osci-tk-conservation-figure' data='figure-2.xml'>
         <img src="url-to-fallback-image"/>
-        <div class='caption'>Fig. 13.4</div>
-      </div>
-    </object>
+      </object>
+      <figcaption>Fig. 13.4</figcaption>
+    </figure>
 ```
 The relevant parts of the package document would look like this:
 ```xml
