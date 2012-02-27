@@ -8,5 +8,6 @@ A list of the API categories to be implemented. Note that users are excluded fro
     * [ePub Navigation Document](wiki/ePub Navigation Document)
     * [ePub Content Documents](wiki/ePub Content Documents)
     * [Solr Search](wiki/Content Search Solr Api)
+* [Figures](wiki/Figures Api)
 * [Notes](wiki/Notes Api)
 * [Citation](wiki/Citation Api)
