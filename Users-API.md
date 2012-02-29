@@ -14,6 +14,7 @@ The response will be returned in JSON with the following format:
 ```javascript
 {
     success: (boolean)
+    error: (string) // if applicable
 }
 ```
 
@@ -31,5 +32,6 @@ The response will be returned in JSON with the following format:
 ```javascript
 {
     success: (boolean)
+    error: (string) // if applicable
 }
 ```
