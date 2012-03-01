@@ -16,6 +16,13 @@ The response will be returned in JSON with the following format:
 ```javascript
 {
     success: (boolean)
+    // if success:
+    note: {
+        id: (int),
+        section_id: (int),
+        paragraph_id: (int),
+        note: (string),
+        tags: [(string)]
 }
 ```
 
@@ -35,9 +42,9 @@ The response will be returned in JSON with the following format:
 {
     success: (boolean),
     notes: [
-        { book_id: (string), section_id: (string), paragraph: (string), note: (string), tags: [(string)] },
-        { book_id: (string), section_id: (string), paragraph: (string), note: (string), tags: [(string)] },
-        { book_id: (string), section_id: (string), paragraph: (string), note: (string), tags: [(string)] } 
+        { id: (int), section_id: (int), paragraph: (int), note: (string), tags: [(string)] },
+        { id: (int), section_id: (int), paragraph: (int), note: (string), tags: [(string)] },
+        { id: (int), section_id: (int), paragraph: (int), note: (string), tags: [(string)] } 
     ]
 }
 ```
