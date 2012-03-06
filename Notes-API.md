@@ -6,6 +6,7 @@ The Notes API provides the ability to store and retrieve a user's notes for a pu
 Notes are stored for an individual user at the paragraph level
 
 * Parameters
+    * id (optional) - The id of the note.  If present, will make update an existing note
     * section_id (required) - The id of the section to store for
     * paragraph_id (required) - The id of the paragraph to store for
     * note (required) - The content of the note
