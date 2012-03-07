@@ -12,3 +12,7 @@ A list of the API categories to be implemented. Note that users are excluded fro
 * [Users API](wiki/Users Api)
 * [Notes API](wiki/Notes Api)
 * [Citation API](wiki/Citation Api)
+
+## Dev notes
+
+* [Predefined XML entities](http://www.w3.org/TR/xml11/#sec-predefined-ent)
