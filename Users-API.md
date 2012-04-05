@@ -1,5 +1,25 @@
 The Users API provides the ability register and log in users.
 
+## Determining a User's session state
+(HTTP POST http://example.com/api/users)
+
+* Parameters
+    * action (required) - "status"
+
+The response will be returned in JSON with the following format:
+
+```javascript
+{
+    success: (boolean),
+    // if successful 
+    user: {
+        username: (string),
+        email: (string),
+        id: (int)
+    }
+}
+```
+
 ## Logging in a User 
 (HTTP POST http://example.com/api/users)
 
@@ -13,8 +33,14 @@ The response will be returned in JSON with the following format:
 
 ```javascript
 {
-    success: (boolean)
-    error: (string) // if applicable
+    success: (boolean),
+    error: (string), // if applicable
+    // if successful
+    user: {
+        username: (string),
+        email: (string),
+        id: (int)
+    }
 }
 ```
 
@@ -31,7 +57,13 @@ The response will be returned in JSON with the following format:
 
 ```javascript
 {
-    success: (boolean)
+    success: (boolean),
+    // if successful 
+    user: {
+        username: (string),
+        email: (string),
+        id: (int)
+    }
     error: (string) // if applicable
 }
 ```
