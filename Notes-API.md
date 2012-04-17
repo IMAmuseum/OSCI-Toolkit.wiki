@@ -43,9 +43,9 @@ The response will be returned in JSON with the following format:
 {
     success: (boolean),
     notes: [
-        { id: (int), section_id: (int), paragraph: (int), note: (string), tags: [(string)] },
-        { id: (int), section_id: (int), paragraph: (int), note: (string), tags: [(string)] },
-        { id: (int), section_id: (int), paragraph: (int), note: (string), tags: [(string)] } 
+        { id: (int), section_id: (int), paragraph_id: (int), note: (string), tags: [(string)] },
+        { id: (int), section_id: (int), paragraph_id: (int), note: (string), tags: [(string)] },
+        { id: (int), section_id: (int), paragraph_id: (int), note: (string), tags: [(string)] } 
     ]
 }
 ```
