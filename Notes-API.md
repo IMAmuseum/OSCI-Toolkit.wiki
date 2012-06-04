@@ -7,10 +7,10 @@ Notes are stored for an individual user at the paragraph level
 
 * Parameters
     * id (optional) - The id of the note.  If present, will make update an existing note
-    * section_id (required) - The id of the section to store for
-    * paragraph_id (required) - The id of the paragraph to store for
-    * note (required) - The content of the note
-    * tags (optional) - An array of tags to associate with this note
+    * section_id (required, integer) - The id of the section to store for
+    * content_id (required, string) - The id of the paragraph to store for
+    * note (required, string) - The content of the note
+    * tags (optional, array) - An array of tags to associate with this note
 
 The response will be returned in JSON with the following format:
 
@@ -21,7 +21,7 @@ The response will be returned in JSON with the following format:
     note: {
         id: (int),
         section_id: (int),
-        paragraph_id: (int),
+        content_id: (string),
         note: (string),
         tags: [(string)]
 }
@@ -34,7 +34,7 @@ Notes are retrieved per section, or by section and (optional) paragraph
 
 * Parameters
     * section_id (required) - The id of the section to retrieve for
-    * paragraph_id (optional) - The id of the paragraph to retrieve for
+    * content_id (optional) - The id of the content to retrieve for
     * include_children (optional) - Retrieves notes for all children sections as well
 
 The response will be returned in JSON with the following format:
@@ -43,9 +43,9 @@ The response will be returned in JSON with the following format:
 {
     success: (boolean),
     notes: [
-        { id: (int), section_id: (int), paragraph_id: (int), note: (string), tags: [(string)] },
-        { id: (int), section_id: (int), paragraph_id: (int), note: (string), tags: [(string)] },
-        { id: (int), section_id: (int), paragraph_id: (int), note: (string), tags: [(string)] } 
+        { id: (int), section_id: (int), content_id: (string), note: (string), tags: [(string)] },
+        { id: (int), section_id: (int), content_id: (string), note: (string), tags: [(string)] },
+        { id: (int), section_id: (int), content_id: (string), note: (string), tags: [(string)] } 
     ]
 }
 ```
