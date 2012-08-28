@@ -18,3 +18,4 @@ A list of the API categories to be implemented. Note that users are excluded fro
 * [Predefined XML entities](http://www.w3.org/TR/xml11/#sec-predefined-ent)
 * [Understanding MVC and MVP for JS and Backbone Developers](http://addyosmani.com/blog/understanding-mvc-and-mvp-for-javascript-and-backbone-developers/)
 * [JS Build](wiki/JS Build)
+* [Front-end event flow](wiki/Front End Event Flow)
