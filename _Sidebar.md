@@ -1,9 +1,4 @@
-[[Home]]
-
-**OSCI Toolkit Quick Links**
-
-**API Reference**
-
+**Table of Contents**
 
 * [ePub Package Document](wiki/ePub Package Document)
 * [ePub Navigation Document](wiki/ePub Navigation Document)
@@ -13,3 +8,7 @@
 * [Users API](wiki/Users Api)
 * [Notes API](wiki/Notes Api)
 * [Citation API](wiki/Citation Api)
+
+**Other Links**
+
+* [OSCI Toolkit](http://oscitoolkit.org)
