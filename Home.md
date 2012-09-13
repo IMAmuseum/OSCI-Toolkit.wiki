@@ -6,4 +6,4 @@ This documentation describes how to use the various components of the OSCI Toolk
 
 * [Authoring Tools](wiki/Authoring Tools) - Learn about the capabilities and how to use the OSCI Toolkit authoring tools. 
 * [Epub Content](wiki/Epub Content) - Details on the Epub specification and how it is used in the OSCI Toolkit.
-* [API](wiki/Api) - Building a custom app on top of OSCI? Find out what data is provided by the OSCI Toolkit API here.
+* [API](wiki/Api) - Building a custom app on top of the OSCI Toolkit? Find out what data is provided by the OSCI Toolkit API here.
