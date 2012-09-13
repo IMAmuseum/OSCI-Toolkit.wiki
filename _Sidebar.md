@@ -2,7 +2,7 @@
 
 * [[Authoring Tools|Authoring-Tools]]
     * [[Creating a new Publication|New-Publication]]
-    * [[Adding content to a Publication/Book|Adding-Content]]
+    * [[Creating content for a Publication|Adding-Content]]
     * [[Adding Footnotes|Adding-Footnotes]]
     * [[Adding Figures|Adding-Figures]]
     * [[Exporting an ePub document|Export-Epub]]
