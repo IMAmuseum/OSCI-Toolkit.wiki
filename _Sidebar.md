@@ -1,7 +1,7 @@
 **Table of Contents**
 
 * [[Authoring Tools|Authoring-Tools]]
-    * [[Creating a new Publication/Book|New-Publication]]
+    * [[Creating a new Publication|New-Publication]]
     * [[Adding content to a Publication/Book|Adding-Content]]
     * [[Adding Footnotes|Adding-Footnotes]]
     * [[Adding Figures|Adding-Figures]]
