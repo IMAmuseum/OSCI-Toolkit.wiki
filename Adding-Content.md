@@ -1,4 +1,4 @@
-# Creating content for a Publication
+#Creating content for a Publication
 
 The OSCI Toolkit authoring tools provide a custom content type titled "Section". This content type is used to store publication content and should be used when adding content to a publication. To get started proceed to the "Add Content" section of the Druapl installation. Here you will see a list of content types, similar to the following:
 
