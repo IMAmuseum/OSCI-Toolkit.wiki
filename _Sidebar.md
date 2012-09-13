@@ -1,18 +1,18 @@
 **Table of Contents**
 
-* [Authoring Tools](wiki/Authoring-Tools)
-    * [Creating a new Publication/Book](wiki/New-Publication)
-    * [Adding content to a Publication/Book](wiki/Adding-Content)
-    * [Adding Footnotes](wiki/Adding-Footnotes)
-    * [Adding Figures](wiki/Adding-Figures)
-    * [Exporting an ePub document](wiki/Export-Epub)
-* [ePub Content](wiki/ePub-Content)
-* [Api](wiki/Api)
-    * [Citation Api](wiki/Citation-Api)
-    * [Figure Api](wiki/Figure-Api)
-    * [Note Api](wiki/Note-Api)
-    * [User Api](wiki/User-Api)
-    * [Search Api](wiki/Search-Api)
+* [[Authoring Tools|Authoring-Tools]]
+    * [[Creating a new Publication/Book|New-Publication]]
+    * [[Adding content to a Publication/Book|Adding-Content]]
+    * [[Adding Footnotes|Adding-Footnotes]]
+    * [[Adding Figures|Adding-Figures]]
+    * [[Exporting an ePub document|Export-Epub]]
+* [[ePub Content|ePub-Content]]
+* [[Api|Api]]
+    * [[Citation Api|Citation-Api]]
+    * [[Figure Api|Figure-Api]]
+    * [[Note Api|Note-Api]]
+    * [[User Api|User-Api]]
+    * [[Search Api|Search-Api]]
 
 ---
 
