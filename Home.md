@@ -21,8 +21,6 @@ __Online output__ - In this case, the content is accessed from a URL. The reader
 
 __Exported output__ - In this case, the ePub output is bundled in zip format according to the W3C specification. It may be the case that some media is still referenced via URL to reduce the size of the exported ePub file, but fallback media will be included to provide for an offline viewing experience if the network is inaccessible.
 
-*
-
 ## Dev notes
 
 * [Predefined XML entities](http://www.w3.org/TR/xml11/#sec-predefined-ent)
