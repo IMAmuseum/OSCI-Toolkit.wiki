@@ -3,6 +3,11 @@ The OSCI Toolkit generates publication output in the ePub3 format specified by t
 
 There are two ways that the OSCI Toolkit CMS produces ePub output:
 
-__Online output__ - In this case, the content is accessed from a URL. The reader first loads the online version of the ePub package document, which contains URL references to other ePub documents and the media files that comprise the publication.
+* __Online output__ - In this case, the content is accessed from a URL. The reader first loads the online version of the ePub package document, which contains URL references to other ePub documents and the media files that comprise the publication.
+* __Exported output__ - In this case, the ePub output is bundled in zip format according to the W3C specification. It may be the case that some media is still referenced via URL to reduce the size of the exported ePub file, but fallback media will be included to provide for an offline viewing experience if the network is inaccessible.
 
-__Exported output__ - In this case, the ePub output is bundled in zip format according to the W3C specification. It may be the case that some media is still referenced via URL to reduce the size of the exported ePub file, but fallback media will be included to provide for an offline viewing experience if the network is inaccessible.
+---
+
+* [[ePub Package Document|ePub-Package-Document]]
+* [[ePub Navigation Document|ePub-Navigation-Document]]
+* [[ePub Content Documents|ePub-Content-Document]]
