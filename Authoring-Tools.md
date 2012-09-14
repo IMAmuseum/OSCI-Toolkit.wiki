@@ -6,4 +6,4 @@ The OSCI toolkit provides content Authors and Editors with a set of tools to eas
 * [[Creating content for a Publication|Adding-Content]]
 * [[Adding Footnotes|Adding-Footnotes]]
 * [[Adding Figures|Adding-Figures]]
-* [[Exporting an ePub document|Export-Epub]]
+* [[Exporting an ePub document|Export-ePub]]

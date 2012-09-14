@@ -5,7 +5,7 @@
     * [[Creating content for a Publication|Adding-Content]]
     * [[Adding Footnotes|Adding-Footnotes]]
     * [[Adding Figures|Adding-Figures]]
-    * [[Exporting an ePub document|Export-Epub]]
+    * [[Exporting an ePub document|Export-ePub]]
 * [[ePub Content|ePub-Content]]
     * [[ePub Package Document|ePub-Package-Document]]
     * [[ePub Navigation Document|ePub-Navigation-Document]]
