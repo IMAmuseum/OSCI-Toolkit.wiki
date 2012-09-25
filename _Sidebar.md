@@ -22,4 +22,4 @@
 **Other Links**
 
 * [[OSCI Toolkit|http://oscitoolkit.org]]
-* [[OSCI Toolkit Frontend|https://github.com/IMAmuseum/OSCI-Toolkit-Frontend]]
+* [[OSCI Toolkit Frontend|https://github.com/IMAmuseum/OSCI-Toolkit-Frontend/wiki]]
