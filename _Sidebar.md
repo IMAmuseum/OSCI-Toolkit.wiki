@@ -6,6 +6,7 @@
     * [[Adding Footnotes|Adding-Footnotes]]
     * [[Adding Figures|Adding-Figures]]
     * [[Exporting an ePub document|Export-ePub]]
+    * [[Installation Notes]]
 * [[ePub Content|ePub-Content]]
     * [[ePub Package Document|ePub-Package-Document]]
     * [[ePub Navigation Document|ePub-Navigation-Document]]
