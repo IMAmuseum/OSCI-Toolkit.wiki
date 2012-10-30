@@ -1,12 +1,12 @@
 **Table of Contents**
 
+* [[Installation Steps]]
 * [[Authoring Tools|Authoring-Tools]]
     * [[Creating a new Publication|New-Publication]]
     * [[Creating content for a Publication|Adding-Content]]
     * [[Adding Footnotes|Adding-Footnotes]]
     * [[Adding Figures|Adding-Figures]]
     * [[Exporting an ePub document|Export-ePub]]
-    * [[Installation Notes]]
 * [[ePub Content|ePub-Content]]
     * [[ePub Package Document|ePub-Package-Document]]
     * [[ePub Navigation Document|ePub-Navigation-Document]]
