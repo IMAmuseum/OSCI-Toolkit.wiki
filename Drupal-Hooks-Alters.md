@@ -1,6 +1,6 @@
 Hooks
 
-osci_tk_epub.module
+**osci_tk_epub.module**
 figure_html_* (node type)
 osci_tk_layered_image_figure_html_layered_image 
 osci_tk_layered_image_figure_html_iip_asset
