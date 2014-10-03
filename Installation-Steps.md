@@ -1,4 +1,4 @@
-# Manual Install
+## Manual Install
 
 1. Download Drupal from https://www.drupal.org/project/drupal
 2. Extract files into desired directory install directory
