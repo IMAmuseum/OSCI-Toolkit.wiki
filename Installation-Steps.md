@@ -9,7 +9,7 @@
 6. From the build directory run build-dependencies.sh (requires wget, unzip)
 7. Enable OSCI Toolkit Modules through Drupal
 8. Add ePub Links block to sidebar (restrict to content types publication & section)
-9. Add Nodetree Navigation to sidebar (restrict to content types publication & section)
+9. Add Nodetree Navigation block to sidebar (restrict to content types publication & section)
 10. Set proper role permission on the OSCI Toolkit Default Format (text format)
 11. Enable ckeditor for the OSCI Toolkit Default Format (/admin/config/content/wysiwyg)
 12. Add the following CKEditor buttons (bold, italic, underline, paste from word, OSCI - Footnote reference, OSCI - Figure Reference, OSCI - Figure, block quote, html block format)
