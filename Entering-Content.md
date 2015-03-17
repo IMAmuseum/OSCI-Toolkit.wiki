@@ -21,8 +21,8 @@ After selecting the "Section" content type a form will appear that allows for th
 * The "Subtitle" field is utilized by ePub generator and some of the web themes
 * The "Thumbnail" field is used to represent a section a graphic. This is utilized in certain web themes.
 * The "Body" field is where the section content is entered. Content can be pasted into this field from programs like Microsoft Word and it will attempt to standardize the formatting. If content is pasted from Word, the formatting should be reviewed to ensure the output of the section looks as intended.
-* More information on entering Figures can be found here:
-* More information on entering Footnotes can be found here:
+* More information on entering Figures can be found here: [[Adding Figures|Adding-Figures]]
+* More information on entering Footnotes can be found here: [[Adding Footnotes|Adding-Footnotes]]
 
 The "Revision Information" tab at the bottom can be used for revision management. The OSCI Toolkit will display the most recent published revision by default. It will also allow for links to previous revisions to work in the web view.
 
