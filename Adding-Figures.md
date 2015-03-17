@@ -34,7 +34,7 @@ Edit the section document that you would like to add the figure to.
 
 ## Step 2
 
-From the section edit form locate and click the Figures tab along the left hand side of the page.
+From the section edit form, locate and click the "Figures" tab along the left hand side of the page.
 
 [[img/figure-form.png]]
 
