@@ -32,6 +32,6 @@ To view existing Footnotes, click the Footnotes tab. From this tab all of the fo
 
 ## Import Footnotes/Endnotes from Microsoft Word
 
-If content is being entered from a Microsoft Word document and the footnote/endnote functionality has been utilized, the OSCI Toolkit will automatically create the footnotes and the proper references. 
+If content is being entered from a Microsoft Word document and the footnote/endnote functionality has been utilized, the OSCI Toolkit will automatically create the footnotes and the proper references. To use this functionality, click the "Paste from Word" button in the content entry toolbar. Then paste in the Word document content and the footnotes will be created.
 
 [[img/paste-from-word.png]]
