@@ -24,4 +24,4 @@ Finally click "Save".
 
 ## Notes
 
-After saving this section it can be added to a Publication. To add it to a publication see the [[Creating a new Publication|New-Publication]] documentation.
+After saving this section it can be added to a Publication. To add it to a publication see the [[Creating a  Publication|Creating-a-Publication]] documentation.
