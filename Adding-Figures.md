@@ -26,7 +26,7 @@ If a specific thumbnail is required for this asset, upload it now.
 
 Click the "Save" button to save the asset.
 
-# Add the Asset as a Figure in a Section
+# Turn an Asset into a Figure
 
 ## Step 1
 
