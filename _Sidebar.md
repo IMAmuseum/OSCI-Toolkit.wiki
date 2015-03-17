@@ -1,6 +1,7 @@
 **Table of Contents**
 
 * [[Installation Steps]]
+* [[System Requirements]]
 * [[Content Authoring|Content-Authoring]]
     * [[Creating a Publication|Creating-a-Publication]]
     * [[Entering Content|Entering-Content]]
