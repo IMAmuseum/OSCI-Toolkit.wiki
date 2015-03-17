@@ -8,6 +8,7 @@ The links in the **ePub Links** menu provide access to the components of the ePu
 * Nav Document - the ePub3 navigation document
 * NCX Document - the backward-compatible (ePub 2) navigation document
 * Package Document - the package document describing the entire publication (also used to render the book in the OSCI Toolkit fronted)
+* Print-friendly - a printer friendly version of the content
 
 Note that the markup provided at these links contains URL references to publication content, whereas the file exported using Publish ePub is a stand-alone container that contains all media required to render the publication.
 
