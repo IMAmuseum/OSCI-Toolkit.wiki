@@ -1,7 +1,7 @@
 **Table of Contents**
 
 * [[Installation Steps]]
-* [[Authoring Tools|Authoring-Tools]]
+* [[Content Authoring|Content-Authoring]]
     * [[Creating a Publication|Creating-a-Publication]]
     * [[Creating content for a Publication|Adding-Content]]
     * [[Adding Footnotes|Adding-Footnotes]]
