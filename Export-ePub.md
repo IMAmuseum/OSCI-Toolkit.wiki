@@ -1,5 +1,3 @@
-#EXPORTING AN EPUB DOCUMENT
-
 The OSCI Toolkit authoring system allows authors to export a book to ePub format. The ePub document can then be viewed using an eReader such as the iPad, and can be converted to the mobi format used by the Kindle.
 
 ##THE EPUB LINKS MENU
