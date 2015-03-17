@@ -3,7 +3,7 @@
 * [[Installation Steps]]
 * [[Content Authoring|Content-Authoring]]
     * [[Creating a Publication|Creating-a-Publication]]
-    * [[Creating content for a Publication|Adding-Content]]
+    * [[Entering Content|Entering-Content]]
     * [[Adding Footnotes|Adding-Footnotes]]
     * [[Adding Figures|Adding-Figures]]
     * [[Exporting an ePub document|Export-ePub]]
