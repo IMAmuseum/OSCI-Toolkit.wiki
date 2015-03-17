@@ -18,7 +18,7 @@ After selecting the "Publication" content type enter the appropriate information
 
 ---
 
-To add sections to the publication select the "Content" tab. This will display an auto-complete field that can be used to add sections of content to the publication. 
+If you have already entered section content, you can manage the Table of Contents for the publication with the "Content" tab. To add sections to the publication select the "Content" tab. This will display an auto-complete field that can be used to add sections of content to the publication. 
 
 [[img/publication-add-sections.png]]
 
