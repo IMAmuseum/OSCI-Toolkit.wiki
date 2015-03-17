@@ -1,8 +1,8 @@
-#ADDING FIGURES
-
 Figures allow for the addition of images, audio, video, and other interactive elements to a publication. Currently creating a figure is a two-part process, creating the asset, and adding the figure to a section.
 
-##Create an Asset
+#Create an Asset
+
+## Step 1
 
 To create an asset navigate to the create content screen.
 
