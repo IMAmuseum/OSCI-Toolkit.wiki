@@ -1,5 +1,3 @@
-# Creating a Publication
-
 The OSCI Toolkit authoring tools provide a custom content type titled "Publication". This content type is used to store publication metadata and is the starting point for creating a new publication. 
 
 ## Step 1
