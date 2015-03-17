@@ -1,4 +1,4 @@
-Figures allow for the addition of images, audio, video, and other interactive elements to a publication. Currently creating a figure is a two-part process, creating the asset, and adding the figure to a section.
+Figures allow for the addition of images, audio, video, and other interactive elements to a publication. Currently creating a figure is a two-part process, creating the asset, and adding the figure to a section. When adding figures to a new section it is always best to save the section prior to adding any figures. This will ensure proper numbering and referencing of the figures added.
 
 #Create an Asset
 
