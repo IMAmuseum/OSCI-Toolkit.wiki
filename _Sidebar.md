@@ -2,7 +2,7 @@
 
 * [[Installation Steps]]
 * [[Authoring Tools|Authoring-Tools]]
-    * [[Creating a Publication|New-Publication]]
+    * [[Creating a Publication|Creating-a-Publication]]
     * [[Creating content for a Publication|Adding-Content]]
     * [[Adding Footnotes|Adding-Footnotes]]
     * [[Adding Figures|Adding-Figures]]
