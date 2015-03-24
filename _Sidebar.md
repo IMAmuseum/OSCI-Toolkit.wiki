@@ -8,6 +8,7 @@
     * [[Adding Footnotes|Adding-Footnotes]]
     * [[Adding Figures|Adding-Figures]]
     * [[Exporting ePub|Export-ePub]]
+* [[Custom Figure Type|Custom-Figure-Type]]
 * [[ePub Content|ePub-Content]]
     * [[ePub Package Document|ePub-Package-Document]]
     * [[ePub Navigation Document|ePub-Navigation-Document]]
