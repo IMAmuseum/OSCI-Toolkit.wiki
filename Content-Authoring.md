@@ -11,4 +11,3 @@ The following tutorials will help you get started with content entry. After comp
 * [[Adding Footnotes|Adding-Footnotes]]
 * [[Adding Figures|Adding-Figures]]
 * [[Exporting an ePub document|Export-ePub]]
-* [[Installation Notes]]
