@@ -7,7 +7,7 @@ The OSCI toolkit provides content Authors and Editors with a set of tools to eas
 The following tutorials will help you get started with content entry. After completing these tutorials you will have a solid foundation for how to get all content into the OSCI Toolkit.
 
 * [[Creating a Publication|Creating-a-Publication]]
-* [[Creating content for a Publication|Adding-Content]]
+* [[Creating content for a Publication|Entering-Content]]
 * [[Adding Footnotes|Adding-Footnotes]]
 * [[Adding Figures|Adding-Figures]]
 * [[Exporting an ePub document|Export-ePub]]
