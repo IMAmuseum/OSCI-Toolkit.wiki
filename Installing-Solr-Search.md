@@ -80,7 +80,7 @@ Meanwhile, visit here while you wait:
 http://osci.app:8080/solr/select/?q=*%3A*&qt=standard
 
 This is the absolute smallest wildcard query that will return results.  
-At first, while Solr is still indexing content, it will return an empty result set.
+At first, while Solr is still indexing content, it will return an empty result set.  
 Refresh that page every minute or so until it is done (2-3 min).
 
 Explore the Solr admin panel for more options:  
