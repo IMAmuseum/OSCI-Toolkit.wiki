@@ -37,6 +37,7 @@ Example admin user:
     </tomcat-users>
 
 
+
     sudo service tomcat6 restart
 
 http://osci.app:8080/manager/html
