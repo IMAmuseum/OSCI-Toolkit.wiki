@@ -8,9 +8,15 @@ https://www.digitalocean.com/community/tutorials/how-to-install-solr-on-ubuntu-1
     sudo ln -s /usr/lib/jvm/java-7-openjdk-amd64 /usr/java/default
     sudo apt-get -y install solr-tomcat
 
+For the purposes of this tutorial, we assume that OSCI is installed at `osci.app`.
+
+Check to make sure that Solr is successfully installed by visiting here:  
 http://osci.app:8080/solr/admin/ping
 
-Check what version you have. ApacheSolr is compatible with several. We’ll assume you have 3.x
+Check what version of Solr you've installed here:  
+http://osci.app:8080/solr/admin/registry.jsp
+
+ApacheSolr is compatible with several. We’ll assume you have 3.x
 
 Copy all 11 files in `/sites/all/modules/apachesolr/solr-conf/solr-3.x` to `/etc/solr/conf`.  
 To be safe, make a backup of the files which are to be overridden:
