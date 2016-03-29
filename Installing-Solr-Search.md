@@ -18,7 +18,7 @@ http://osci.app:8080/solr
 Find what version of Solr you've installed here:  
 http://osci.app:8080/solr/admin/registry.jsp
 
-Drupal's [ApacheSolr](https://www.drupal.org/project/apachesolr) module is compatible with several versions of Solr. We’ll assume you have `3.x`  
+Drupal's [Apache Solr Search](https://www.drupal.org/project/apachesolr) module is compatible with several versions of Solr. We’ll assume you have `3.x` for the purposes of your tutorial.
 
 Copy all 11 files in `/sites/all/modules/apachesolr/solr-conf/solr-3.x` to `/etc/solr/conf`.  
 To be safe, make a backup of any files which would be overridden.
@@ -51,6 +51,21 @@ Click the `Reload` command on the `/solr` application.
 Give it a minute or so to restart, just in case.
 
 Now, you must verify that the new schema is loaded correctly. 
+Go to http://osci.app:8080/solr/admin and click `Schema`  
+Verify that `<schema name="drupal-4.3-solr-x.x" ..>`, where `x.x` fits your Solr version.
+
+If you get 500 errors at this stage, chances are that you've copied over files from the wrong `solr-x.x`  to `/etc/solr/conf`. Verify which version of Solr you installed, perhaps by checking the version of the `tomcat-solr` package you `apt-get`-ed earlier and cross-referencing that with its docs.
+
+At this point, you've completed the terminal-heavy part of the tutorial. Congrats! Everything else should be fairly straight-forward config through the Drupal admin panel.
+
+First, you must ensure that the following three modules are enabled in Drupal
+- OSCI Search
+- Apache Solr framework
+- Apache Solr search
+
+Make sure to click `Save configuration` if you've made any changes.
+
+
 
 Change the url of the localhost server to wherever your server is located
 
