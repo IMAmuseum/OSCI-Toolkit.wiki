@@ -50,7 +50,7 @@ Login with the user you just created.
 Click the `Reload` command on the `/solr` application.
 Give it a minute or so to restart, just in case.
 
-Now, you must verify that the new schema is loaded correctly. 
+Now, you must verify that the new schema is loaded correctly.  
 Go to http://osci.app:8080/solr/admin and click `Schema`  
 Verify that `<schema name="drupal-4.3-solr-x.x" ..>`, where `x.x` fits your Solr version.
 
