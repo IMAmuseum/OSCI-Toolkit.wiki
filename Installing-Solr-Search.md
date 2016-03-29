@@ -13,12 +13,12 @@ First, we will follow [this tutorial](https://www.digitalocean.com/community/tut
 For this tutorial, we assume that your OSCI instance is located at `osci.app`.
 
 Quick check to make sure that Solr is successfully installed by visiting here:  
-http://osci.app:8080/solr/admin/ping
+http://osci.app:8080/solr
 
 Find what version of Solr you've installed here:  
 http://osci.app:8080/solr/admin/registry.jsp
 
-ApacheSolr is compatible with several versions of Solr. We’ll assume you have `3.x`  
+Drupal's [ApacheSolr](https://www.drupal.org/project/apachesolr) module is compatible with several versions of Solr. We’ll assume you have `3.x`  
 
 Copy all 11 files in `/sites/all/modules/apachesolr/solr-conf/solr-3.x` to `/etc/solr/conf`.  
 To be safe, make a backup of any files which would be overridden.
@@ -46,10 +46,11 @@ After modifying and saving `tomcat-users.xml`, you must restart the Tomcat servi
 Access the Tomcat manager panel here:  
 http://osci.app:8080/manager/html
 
-Login with the user you created.
+Login with the user you just created.
+Click the `Reload` command on the `/solr` application.
+Give it a minute or so to restart, just in case.
 
-Click the `Reload` command on the `/solr` application.  
-Verify that the schema
+Now, you must verify that the new schema is loaded correctly. 
 
 Change the url of the localhost server to wherever your server is located
 
