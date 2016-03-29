@@ -54,7 +54,7 @@ Now, you must verify that the new schema is loaded correctly.
 Go to http://osci.app:8080/solr/admin and click `Schema`  
 Verify that `<schema name="drupal-4.3-solr-x.x" ..>`, where `x.x` fits your Solr version.
 
-If you get 500 errors at this stage, chances are that you've copied over files from the wrong `solr-x.x`  to `/etc/solr/conf`. Verify which version of Solr you installed, perhaps by checking the version of the `tomcat-solr` package you `apt-get`-ed earlier and cross-referencing that with its docs.
+If you've got `HTTP 500` errors at this stage, you might have copied over files from the wrong `solr-x.x`  to `/etc/solr/conf`. Verify which version of Solr you installed, perhaps by checking the version of the `tomcat-solr` package you `apt-get`-ed earlier and cross-referencing that with its docs.
 
 At this point, you've completed the terminal-heavy part of the tutorial. Congrats! Everything else should be fairly straight-forward config through the Drupal admin panel.
 
@@ -65,9 +65,12 @@ First, you must ensure that the following three modules are enabled in Drupal
 
 Make sure to click `Save configuration` if you've made any changes.
 
+Click `Configure` for the `Apache Solr framework` module. You'll be taken to this page:  
+http://osci.app/admin/config/search/apachesolr/settings
+
+If the default `localhost server` row is lighting up red, you might need to change its URL as appropriate. For instance, in our case, we might change it to `http://osci.app:8080/solr`
 
 
-Change the url of the localhost server to wherever your server is located
 
 In Drupal, go to Modules > Apache Solr framework > Default Index > Index all queued content.
 
