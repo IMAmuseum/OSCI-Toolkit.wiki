@@ -25,7 +25,7 @@ To be safe, make a backup of any files which would be overridden.
 
 If you've installed a different version of Solr, you will need to copy files from a different `solr-conf` subfolder. The total number of files you'll need to copy might change. `solr-1.4` for instance, has only three files. In all cases, you will need to copy over all the files in the folder.
 
-Next, you will need to reload the Solr instance. There are several ways to do it, but the easiest route is probably via the Tomcat admin panel. Run the following command to install the Tomcat manager:
+Next, you will need to reload the Solr instance. There are several ways to do it, but the easiest route is probably via the Tomcat admin panel. Run this command to install the Tomcat manager:
 
     sudo apt-get -y install tomcat6-admin
 
