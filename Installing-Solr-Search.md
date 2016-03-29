@@ -54,7 +54,7 @@ Now, you must verify that the new schema is loaded correctly.
 Go to http://osci.app:8080/solr/admin and click `Schema`  
 Verify that `<schema name="drupal-4.3-solr-x.x" ..>`, where `x.x` fits your Solr version.
 
-If you've got `HTTP 500` errors at this stage, you might have copied over files from the wrong `solr-x.x`  to `/etc/solr/conf`. Verify which version of Solr you installed, perhaps by checking the version of the `tomcat-solr` package you `apt-get`-ed earlier and cross-referencing that with its docs.
+Getting `HTTP 500` errors? You might've copied files from the wrong `solr-x.x` to `/etc/solr/conf`. Verify which version of Solr you installed, perhaps by checking the version of the `tomcat-solr` package you `apt-get`-ed earlier and cross-referencing that with its docs.
 
 At this point, you've completed the terminal-heavy part of the tutorial. Congrats! Everything else should be fairly straight-forward config through the Drupal admin panel.
 
