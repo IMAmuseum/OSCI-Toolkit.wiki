@@ -36,6 +36,7 @@ Example admin user:
       <user username="admin" password="admin" roles="manager"/>
     </tomcat-users>
 
+
     sudo service tomcat6 restart
 
 http://osci.app:8080/manager/html
