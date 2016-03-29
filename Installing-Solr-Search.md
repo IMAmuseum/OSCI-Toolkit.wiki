@@ -70,9 +70,9 @@ http://osci.app/admin/config/search/apachesolr/settings
 If the default `localhost server` row is lighting up red, you might need to change its URL as appropriate. For instance, in our case, we might change it to `http://osci.app:8080/solr`
 
 Next, go to the `Default Index` menu.  
-Click `Delete the Search & Solr index` (optional)
-Click `Queue all content for reindexing`
-Click `Index all queued content`. Confirm.
+Click `Delete the Search & Solr index` (optional)  
+Click `Queue all content for reindexing`  
+Click `Index all queued content`. Confirm.  
 
 **You must now wait at least two minutes.** Solr is not real-time.
 
