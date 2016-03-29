@@ -1,6 +1,7 @@
 **Table of Contents**
 
 * [[Installation Steps]]
+    * [[Installing Solr Search|Installing-Solr-Search]]
 * [[System Requirements]]
 * [[Content Authoring|Content-Authoring]]
     * [[Creating a Publication|Creating-a-Publication]]
