@@ -12,23 +12,25 @@ First, we will follow [this tutorial](https://www.digitalocean.com/community/tut
 
 For this tutorial, we assume that your OSCI instance is located at `osci.app`.
 
-You can quickly check to make sure that Solr is successfully installed by visiting here:  
+Quick check to make sure that Solr is successfully installed by visiting here:  
 http://osci.app:8080/solr/admin/ping
 
-Check what version of Solr you've installed here:  
+Find what version of Solr you've installed here:  
 http://osci.app:8080/solr/admin/registry.jsp
 
-ApacheSolr is compatible with several version of Solr. We’ll assume you have `3.x`  
+ApacheSolr is compatible with several versions of Solr. We’ll assume you have `3.x`  
 
 Copy all 11 files in `/sites/all/modules/apachesolr/solr-conf/solr-3.x` to `/etc/solr/conf`.  
 To be safe, make a backup of any files which would be overridden.
 
-You’ll need to reload the sole instance. There are several ways to do it, the easiest is probably to install the tomcat manager.
+If you've installed a different version of Solr, you will need to copy files from a different `solr-conf` subfolder. The total number of files you'll need to copy might change. `solr-1.4` for instance, has only three files. In all cases, you will need to copy over all the files in the folder.
+
+Next, you will need to reload the Solr instance. There are several ways to do it, but the easiest route is probably via the Tomcat admin panel. Run the following command to install the Tomcat manager:
 
     sudo apt-get -y install tomcat6-admin
 
-You will need to add a user to `/etc/tomcat6/tomcat-users.xml`
-You might need to `sudo chmod` that file first
+You will now need to add a user to `/etc/tomcat6/tomcat-users.xml`
+You might need to `sudo chmod` that file first to make it editable.
 
 Example admin user:
 
@@ -37,14 +39,17 @@ Example admin user:
       <user username="admin" password="admin" roles="manager"/>
     </tomcat-users>
 
-
+After modifying and saving `tomcat-users.xml`, you must restart the Tomcat service:
 
     sudo service tomcat6 restart
 
+Access the Tomcat manager panel here:  
 http://osci.app:8080/manager/html
-Login with the user
 
-Click reload on solr
+Login with the user you created.
+
+Click the `Reload` command on the `/solr` application.  
+Verify that the schema
 
 Change the url of the localhost server to wherever your server is located
 
