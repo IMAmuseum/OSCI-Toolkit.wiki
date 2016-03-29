@@ -10,7 +10,7 @@ First, we will follow [this tutorial](https://www.digitalocean.com/community/tut
     sudo ln -s /usr/lib/jvm/java-7-openjdk-amd64 /usr/java/default
     sudo apt-get -y install solr-tomcat
 
-For this tutorial, we assume that your OSCI instance is located at `osci.app`.
+For this tutorial, we assume that your OSCI instance is located at `example.com`.
 
 Quick check to make sure that Solr is successfully installed:  
 http://example\.com:8080/solr
