@@ -13,10 +13,10 @@ First, we will follow [this tutorial](https://www.digitalocean.com/community/tut
 For this tutorial, we assume that your OSCI instance is located at `osci.app`.
 
 Quick check to make sure that Solr is successfully installed by visiting here:  
-http://osci.app:8080/solr
+http://example\.com:8080/solr
 
 Find what version of Solr you've installed here:  
-http://osci.app:8080/solr/admin/registry.jsp
+http://example\.com:8080/solr/admin/registry.jsp
 
 Drupal's [Apache Solr Search](https://www.drupal.org/project/apachesolr) module is compatible with several versions of Solr. We’ll assume you have `3.x` for the purposes of your tutorial.
 
@@ -44,14 +44,14 @@ After modifying and saving `tomcat-users.xml`, you must restart the Tomcat servi
     sudo service tomcat6 restart
 
 Access the Tomcat manager panel here:  
-http://osci.app:8080/manager/html
+http://example\.com:8080/manager/html
 
 Login with the user you just created.
 Click the `Reload` command on the `/solr` application.
 Give it a minute or so to restart, just in case.
 
 Now, you must verify that the new schema is loaded correctly.  
-Go to http://osci.app:8080/solr/admin and click `Schema`  
+Go to http://example\.com:8080/solr/admin and click `Schema`  
 Verify that `<schema name="drupal-4.3-solr-x.x" ..>`, where `x.x` fits your Solr version.
 
 Getting `HTTP 500` errors? You might've copied files from the wrong `solr-x.x` to `/etc/solr/conf`. Verify which version of Solr you installed, perhaps by checking the version of the `tomcat-solr` package you `apt-get`-ed earlier and cross-referencing that with its docs.
@@ -65,7 +65,7 @@ First, you must ensure that the following three modules are enabled in Drupal:
 
 
 Click `Configure` for the `Apache Solr framework` module. You'll be taken to this page:  
-http://osci.app/admin/config/search/apachesolr/settings
+http://example\.com/admin/config/search/apachesolr/settings
 
 If the default `localhost server` row is lighting up red, you might need to change its URL as appropriate. For instance, in our case, we might change it to `http://osci.app:8080/solr`
 
@@ -77,13 +77,13 @@ Click `Index all queued content`. Confirm.
 **You must now wait at least two minutes.** Solr is not real-time.
 
 Meanwhile, visit here while you wait:  
-http://osci.app:8080/solr/select/?q=*%3A*&qt=standard
+http://example\.com:8080/solr/select/?q=*%3A*&qt=standard
 
 This is the absolute smallest wildcard query that will return results.  
 At first, while Solr is still indexing content, it will return an empty result set.  
 Refresh that page every minute or so until it is done (2-3 min).
 
 Explore the Solr admin panel for more options:  
-http://osci.app:8080/solr/admin/
+http://example\.com:8080/solr/admin/
 
 All set! Good luck.
