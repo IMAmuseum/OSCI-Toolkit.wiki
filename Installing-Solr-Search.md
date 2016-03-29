@@ -1,6 +1,6 @@
-The search functionality of OSCI requires [Apache Solr](https://en.wikipedia.org/wiki/Apache_Solr) to be installed on your server. There are several ways to install Solr, depending on your environment. Here, we will assume that you are running a Linux server, and we will install Solr wrapped in [Apache Tomcat](http://tomcat.apache.org/). Once you are more comfortable with Solr and other services, you can certainly explore other options. Please feel free to edit this wiki page with any additional information.
+The search functionality of OSCI requires [Apache Solr](https://en.wikipedia.org/wiki/Apache_Solr) to be installed on your server. There are several ways to install Solr, depending on your environment. Here, we will assume that you are running an Ubuntu server, and we will install Solr wrapped in [Apache Tomcat](http://tomcat.apache.org/). Once you are more comfortable with Solr and other services, you can certainly explore other options. Please feel free to edit this wiki page with any additional information.
 
-First, we will follow [this tutorial](https://www.digitalocean.com/community/tutorials/how-to-install-solr-on-ubuntu-14-04) to update our Java Development Kit and install the `solr-tomcat` package. Run the following commands in terminal:
+First, we will follow [this tutorial](https://www.digitalocean.com/community/tutorials/how-to-install-solr-on-ubuntu-14-04) to update our Java Development Kit and install the `solr-tomcat` package. Open terminal, SSH to your server, and run the following commands:
 
     sudo apt-get update
     sudo apt-get -y install openjdk-7-jdk --fix-missing
