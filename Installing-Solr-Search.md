@@ -1,4 +1,6 @@
-https://www.digitalocean.com/community/tutorials/how-to-install-solr-on-ubuntu-14-04
+The search functionality of OSCI requires [Apache Solr](https://en.wikipedia.org/wiki/Apache_Solr) to be installed on your server. There are several ways to install Solr, depending on your environment. Here, we assume that you are running a Linux server, and we will install Solr wrapped in [Apache Tomcat](http://tomcat.apache.org/). Once you are more comfortable with Solr and other services, you can certainly explore other options. Please feel free to edit this wiki page with any additional information.
+
+First, we will follow [this tutorial](https://www.digitalocean.com/community/tutorials/how-to-install-solr-on-ubuntu-14-04) to update our Java Development Kit and install the `solr-tomcat` package. Run the following commands in terminal:
 
     sudo apt-get update
     sudo apt-get -y install openjdk-7-jdk --fix-missing
@@ -8,7 +10,7 @@ https://www.digitalocean.com/community/tutorials/how-to-install-solr-on-ubuntu-1
     sudo ln -s /usr/lib/jvm/java-7-openjdk-amd64 /usr/java/default
     sudo apt-get -y install solr-tomcat
 
-For the purposes of this tutorial, we assume that OSCI is installed at `osci.app`.
+For this tutorial, we assume that your OSCI instance is located at `osci.app`.
 
 Check to make sure that Solr is successfully installed by visiting here:  
 http://osci.app:8080/solr/admin/ping
@@ -16,17 +18,10 @@ http://osci.app:8080/solr/admin/ping
 Check what version of Solr you've installed here:  
 http://osci.app:8080/solr/admin/registry.jsp
 
-ApacheSolr is compatible with several. We’ll assume you have 3.x
+ApacheSolr is compatible with several version of Solr. We’ll assume you have `3.x`  
 
 Copy all 11 files in `/sites/all/modules/apachesolr/solr-conf/solr-3.x` to `/etc/solr/conf`.  
-To be safe, make a backup of the files which are to be overridden:
-- elevate.xml
-- mapping-ISOLatin1Accent.txt
-- protwords.txt
-- schema.xml
-- solrconfig.xml
-- stopwords.txt
-- synonyms.txt
+To be safe, make a backup of any files which would be overridden.
 
 You’ll need to reload the sole instance. There are several ways to do it, the easiest is probably to install the tomcat manager.
 
