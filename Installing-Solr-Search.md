@@ -67,7 +67,7 @@ First, you must ensure that the following three modules are enabled in Drupal:
 Click `Configure` for the `Apache Solr framework` module. You'll be taken to this page:  
 http://example\.com/admin/config/search/apachesolr/settings
 
-If the default `localhost server` row is lighting up red, you might need to change its URL as appropriate. For instance, in our case, we might change it to `http://osci.app:8080/solr`
+If the default `localhost server` row is lighting up red, you might need to change its URL as appropriate. For instance, in our case, we might change it to `http://example.com:8080/solr`
 
 Next, go to the `Default Index` menu.  
 Click `Delete the Search & Solr index` (optional)  
