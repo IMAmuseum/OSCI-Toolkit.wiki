@@ -58,21 +58,32 @@ Getting `HTTP 500` errors? You might've copied files from the wrong `solr-x.x` t
 
 At this point, you've completed the terminal-heavy part of the tutorial. Congrats! Everything else should be fairly straight-forward config through the Drupal admin panel.
 
-First, you must ensure that the following three modules are enabled in Drupal
+First, you must ensure that the following three modules are enabled in Drupal:
 - OSCI Search
 - Apache Solr framework
 - Apache Solr search
 
-Make sure to click `Save configuration` if you've made any changes.
 
 Click `Configure` for the `Apache Solr framework` module. You'll be taken to this page:  
 http://osci.app/admin/config/search/apachesolr/settings
 
 If the default `localhost server` row is lighting up red, you might need to change its URL as appropriate. For instance, in our case, we might change it to `http://osci.app:8080/solr`
 
+Next, go to the `Default Index` menu.  
+Click `Delete the Search & Solr index` (optional)
+Click `Queue all content for reindexing`
+Click `Index all queued content`. Confirm.
 
+**You must now wait at least two minutes.** Solr is not real-time.
 
-In Drupal, go to Modules > Apache Solr framework > Default Index > Index all queued content.
+Meanwhile, visit here while you wait:  
+http://osci.app:8080/solr/select/?q=*%3A*&qt=standard
 
-Wait, refresh. Verify that all items were indexed.
-Try searching in http://osci.app:8080/solr/admin/
+This is the absolute smallest wildcard query that will return results.  
+At first, while Solr is still indexing content, it will return an empty result set.
+Refresh that page every minute or so until it is done (2-3 min).
+
+Explore the Solr admin panel for more options:  
+http://osci.app:8080/solr/admin/
+
+All set! Good luck.
