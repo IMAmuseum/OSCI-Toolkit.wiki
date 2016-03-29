@@ -12,7 +12,7 @@ First, we will follow [this tutorial](https://www.digitalocean.com/community/tut
 
 For this tutorial, we assume that your OSCI instance is located at `osci.app`.
 
-Check to make sure that Solr is successfully installed by visiting here:  
+You can quickly check to make sure that Solr is successfully installed by visiting here:  
 http://osci.app:8080/solr/admin/ping
 
 Check what version of Solr you've installed here:  
