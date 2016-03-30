@@ -15,6 +15,8 @@ For this tutorial, we assume that your OSCI instance is located at `example.com`
 Quick check to make sure that Solr is successfully installed:  
 http://example\.com:8080/solr
 
+If you've installed Solr directly, instead of using `solr-tomcat`, your port is likely `8983`, not `8080`.
+
 Find what version of Solr you've installed here:  
 http://example\.com:8080/solr/admin/registry.jsp
 
